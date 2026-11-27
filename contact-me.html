@@ -15,49 +15,43 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="container bar">
-    <a class="brand" href="/">Dr. [Marie]<br>Madeleine Meurer</a>
-    <div class="header-right">
-      <nav class="nav" aria-label="Main"><a href="/">About</a><a href="/academic-cv">CV</a><a href="/research-statement">Research</a><a href="/articles">Articles</a><a href="/dissertation">PhD thesis</a><a href="/teaching-statement">Teaching</a></nav>
-      <a class="btn-outline" href="mailto:meurer@rsm.nl">Contact me</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
-    </div>
-  </div>
+<header class="hdr">
+  <a class="brand" href="/">Dr. [Marie]<br>Madeleine Meurer</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="/">About</a><a href="/academic-cv">CV</a><a href="/research-statement">Research</a><a href="/articles">Articles</a><a href="/dissertation">PhD thesis</a><a href="/teaching-statement">Teaching</a></nav>
+  <a class="cbtn obtn" href="mailto:meurer@rsm.nl">Contact me</a>
 </header>
 <main id="main">
-<div class="container page-head"><h1>Get in contact with me</h1></div>
-<div class="container contact-wrap">
-  <form id="contact-form" class="form">
-    <p class="eyebrow">Contact</p>
-    <div class="row">
-      <div><label for="first">First name</label><input id="first" name="first" autocomplete="given-name"></div>
-      <div><label for="last">Last name</label><input id="last" name="last" autocomplete="family-name"></div>
-    </div>
-    <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email">
-    <label for="title">Title</label><input id="title" name="title">
-    <label for="message">Message</label><textarea id="message" name="message" required></textarea>
-    <div class="btn-row"><button class="btn" type="submit">Send</button></div>
-    <p class="note">Send opens your email app with the message addressed to <a href="mailto:meurer@rsm.nl">meurer@rsm.nl</a>.</p>
+<section class="sec co-head"><h1>Get in contact with me</h1></section>
+<section class="sec co-form">
+  <h2 class="eyebrow g2">CONTACT</h2>
+  <form id="contact-form">
+    <label for="first" style="left:calc(50% - 176.5px);top:122px;width:300px">First name *</label>
+    <input id="first" name="first" required autocomplete="given-name" style="left:calc(50% - 176.5px);top:158px;width:300px;height:57px">
+    <label for="last" style="left:calc(50% + 165.5px);top:122px;width:300px">Last name *</label>
+    <input id="last" name="last" required autocomplete="family-name" style="left:calc(50% + 165.5px);top:158px;width:300px;height:57px">
+    <label for="email" style="left:calc(50% - 176.5px);top:244px;width:642px">Email address *</label>
+    <input id="email" name="email" type="email" required autocomplete="email" style="left:calc(50% - 176.5px);top:280px;width:642px;height:57px">
+    <label for="title" style="left:calc(50% - 176.5px);top:376px;width:642px">Title</label>
+    <input id="title" name="title" style="left:calc(50% - 176.5px);top:412px;width:642px;height:57px">
+    <label for="message" style="left:calc(50% - 176.5px);top:504px;width:474px">Message</label>
+    <textarea id="message" name="message" style="left:calc(50% - 176.5px);top:540px;width:474px;height:116px"></textarea>
+    <button type="submit">Send</button>
   </form>
-  <div class="quote"><small>Someone once told me</small>"Life is too short for boring research"</div>
-</div>
+  <div class="rule" aria-hidden="true"></div>
+</section>
+<section class="sec co-quote">
+  <h2 class="eyebrow g2">Someone once told me</h2>
+  <p>"Life is too short for boring research"</p>
+</section>
 </main>
-<footer class="site-footer">
-  <div class="container">
-    <div class="contact"><a href="mailto:meurer@rsm.nl">meurer@rsm.nl</a><br>+31 (0) 612189707</div>
-    <div class="social">
-      <a href="https://scholar.google.com/citations?user=uvFosE8AAAAJ&amp;hl=de&amp;oi=ao" aria-label="Google Scholar"><img src="/images/icon-google-scholar.png" alt="Google Scholar" loading="lazy"></a>
-      <a href="https://www.linkedin.com/in/madeleine-meurer/" aria-label="LinkedIn"><img src="/images/icon-linkedin.png" alt="LinkedIn" loading="lazy"></a>
-    </div>
-    <div class="footer-links">
-      <a href="/hamrin-project">Hamrin project</a>
-      <a href="/blog">News</a>
-      <a href="/events">Events</a>
-      <a href="/contact-me">Contact</a>
-    </div>
-    <p class="copy">© 2026 Dr. Marie Madeleine Meurer</p>
+<footer class="ftr sec">
+  <p class="fc abs"><a href="mailto:meurer@rsm.nl">meurer@rsm.nl</a><br>+31 (0) 612189707</p>
+  <div class="fs abs">
+    <a href="https://scholar.google.com/citations?user=uvFosE8AAAAJ&amp;hl=de&amp;oi=ao" aria-label="Google Scholar"><img src="/images/icon-google-scholar.png" alt="Google Scholar" loading="lazy"></a>
+    <a href="https://www.linkedin.com/in/madeleine-meurer/" aria-label="LinkedIn"><img src="/images/icon-linkedin.png" alt="LinkedIn" loading="lazy"></a>
   </div>
+  <p class="fcopy abs">© 2026 Dr. Marie Madeleine Meurer</p>
 </footer>
 <script src="/assets/js/site.js" defer></script>
 </body>
